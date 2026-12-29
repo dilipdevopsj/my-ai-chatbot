@@ -1,0 +1,7 @@
+langchain
+ipykernel
+streamlit
+langchain-core
+langchain-groq
+python-dotenv
+pydantic
